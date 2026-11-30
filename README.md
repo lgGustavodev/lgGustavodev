@@ -13,6 +13,70 @@ Desenvolvedor Full Stack, atualmente atuando como **Desenvolvedor Back-End Júni
 
 Acredito no aprendizado contínuo, na evolução técnica e na construção de soluções que gerem valor.
 
+🌐 Conecte-se comigo
+
+
+
+
+
+💼 Experiência profissional
+- CWI Software — Desenvolvedor Back-End Júnior.
+- Bradesco — Atuação em projetos de desenvolvimento e modernização de sistemas financeiros.
+- Desenvolvimento e manutenção de serviços utilizando Java e Spring Boot.
+- Participação em equipes ágeis, revisão de código, versionamento com Git e testes de software.
+
+🛠️ Tecnologias e ferramentas
+Back-End
+
+
+
+
+
+Front-End
+
+
+
+
+
+
+
+Banco de dados e infraestrutura
+
+
+
+
+
+
+Qualidade de software e ferramentas
+
+
+
+
+
+
+🎓 Formação e aprendizado contínuo
+- Análise e Desenvolvimento de Sistemas — Concluído.
+- Engenharia de Software — Em andamento.
+- ONE Tech Foundation — Oracle + Alura.
+- CWI Crescer — Level 1 e Level 2 (500 horas).
+- Full Stack Developer — OneBitCode (em andamento).
+- Inteligência Artificial para Devs — Em andamento.
+
+📊 Estatísticas do GitHub
+<div align="center">
+
+
+
+
+</div>
+
+🚀 Sempre evoluindo!
+A tecnologia está em constante evolução, e eu também.
+
+Meu objetivo é continuar evoluindo como desenvolvedor, aprofundando meus conhecimentos em Back-End, arquitetura de software, sistemas distribuídos e Inteligência Artificial.
+
+Apaixonado por tecnologia. Movido pela curiosidade. Comprometido com a evolução contínua. 🚀
+
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/lggustavodev/)
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-gustavo-9b2b6b2a8/)
