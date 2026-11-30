@@ -84,17 +84,6 @@ Acredito no aprendizado contínuo, na evolução técnica e na construção de s
 - **Inteligência Artificial para Devs** — Em andamento.
 - **Testes de Software e QA** — JUnit, planejamento de testes e qualidade de software.
 
----
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lggustavodev&show_icons=true&theme=dracula&include_all_commits=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lggustavodev&layout=compact&theme=dracula)
-
-</div>
 
 ---
 
