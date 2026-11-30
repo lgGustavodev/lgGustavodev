@@ -1,6 +1,17 @@
 
+# Olá! Eu sou o Luis Gustavo 👋
 
-### Olá! Eu sou o Luis Gustavo</br> Futuro Dev 🚀</br> Estudante ADS
+### Desenvolvedor Full Stack | Java & Spring Boot 🚀
+
+Desenvolvedor Full Stack, atualmente atuando como **Desenvolvedor Back-End Júnior na CWI Software**, em projetos para o **Bradesco**.
+
+🎓 Formado em Análise e Desenvolvimento de Sistemas e cursando Engenharia de Software.
+
+💻 Experiência com desenvolvimento Back-End e Front-End, construção de APIs REST, bancos de dados, testes de software e boas práticas de desenvolvimento.
+
+🤖 Em constante evolução, aprofundando conhecimentos em Inteligência Artificial e explorando novas tecnologias para desenvolver soluções cada vez mais completas.
+
+Acredito no aprendizado contínuo, na evolução técnica e na construção de soluções que gerem valor.
 
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/lggustavodev/)
