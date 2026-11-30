@@ -1,6 +1,6 @@
 # Olá! Eu sou o Luis Gustavo 👋
 
-### Desenvolvedor Full Stack | Java & Spring Boot 🚀
+### Desenvolvedor Full Stack 🚀
 
 Desenvolvedor Full Stack, atualmente atuando como **Desenvolvedor Back-End Júnior na CWI Software**, em projetos para o **Bradesco**.
 
