@@ -18,6 +18,7 @@ Acredito no aprendizado contínuo, na evolução técnica e na construção de s
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-gustavo-9b2b6b2a8/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lggustavodev@gmail.com)
+[![Currículo](https://img.shields.io/badge/Meu_Curr%C3%ADculo-2EA44F?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/lgGustavodev/lgGustavodev/blob/main/curriculo-luis-gustavo.pdf)
 
 ---
 
@@ -74,6 +75,8 @@ Acredito no aprendizado contínuo, na evolução técnica e na construção de s
 
 ## 🎓 Formação e aprendizado contínuo
 
+- **Arquitetura de Soluções com IA** — Alura (em andamento).
+- **Engenharia de Agentes de IA** — Alura (em andamento).
 - **Análise e Desenvolvimento de Sistemas** — Faculdade Anhanguera (concluído).
 - **Engenharia de Software** — Faculdade Anhanguera (em andamento).
 - **ONE Tech Foundation — Back-End + IA** — Oracle + Alura.
